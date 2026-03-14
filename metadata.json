@@ -1,0 +1,7 @@
+{
+  "name": "CallShield AI",
+  "description": "A modern landing page for CallShield AI, a mobile application that protects users from fraud phone calls using real-time AI detection.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
